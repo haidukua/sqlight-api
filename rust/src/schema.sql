@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS profiles (
+    id BLOB NOT NULL PRIMARY KEY CHECK (length(id) = 16),
+    username TEXT NOT NULL COLLATE BINARY UNIQUE
+) STRICT;
+
+CREATE TABLE IF NOT EXISTS sessions (
+    token_hash BLOB NOT NULL PRIMARY KEY CHECK (length(token_hash) = 32),
+    profile_id BLOB NOT NULL REFERENCES profiles(id) ON DELETE CASCADE
+) STRICT;

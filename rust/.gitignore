@@ -1,0 +1,4 @@
+/target/
+/app.sqlite
+/app.sqlite-*
+/cookies.txt

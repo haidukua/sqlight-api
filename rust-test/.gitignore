@@ -1,0 +1,5 @@
+/target/
+/.idea/
+/*.sqlite
+/*.sqlite-shm
+/*.sqlite-wal
